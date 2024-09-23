@@ -1,14 +1,14 @@
-The entirety of this project is built around the `BossBar` class. A `BossBar` object represents the boss barof an individual player, meaning an object must be initialized for each player.
+The entirety of this project is built around the `SBBossBar` class. A `SBBossBar` object represents the boss bar of an individual player, meaning an object must be initialized for each player.
 
-# Initializing a BossBar object
+# Initializing a SBBossBar object
 
-## BossBar#createBossBar
+## SBBossBar#createBossBar
 
 Because the method for creating a boss bar is extremely different in 1.8.x and 1.9+, boss bars are broken into two objects:
 - `LegacyBossBar` for 1.8.x.
 - `ModernBossBar` for 1.9+.
 
-A universal constructor is available in the `BossBar` interface using `BossBar#createBossBar`. This will automatically generate the correct object for the present protocol version.
+A universal constructor is available in the `SBBossBar` interface using `SBBossBar#createBossBar`. This will automatically generate the correct object for the present protocol version.
 
 ### Permanent values
 
@@ -37,13 +37,13 @@ By calling the `update` method packets will be sent to the client to update all 
 
 ### Changing the color
 
-Using the `setColor` method you can modify the color of the boss bar itself. Unfortunately Minecraft does not have full RGB support, so you must use a color present in the `WrapperPlayServerBossBar.Color` enum.
+Using the `setColor` method you can modify the color of the boss bar itself. Unfortunately Minecraft does not have full RGB support, so you must use a color present in the `BossBar.Color` enum. This is an enum that belongs to the BossBar interace in the Adventure library - a separate interface from what we use.
 
 This feature only exists on 1.9+. If it is attempted to be updated in 1.8.x, nothing will occur.
 
 ### Changing the division
 
-Using the `setDivision` method you can modify the division of the boss bar. Unfortunately Minecraft does not have this fully customizable, so you must use a division present in the `WrapperPlayServerBossBar.Division` enum.
+Using the `setDivision` method you can modify the division of the boss bar. Unfortunately Minecraft does not have this fully customizable, so you must use a division present in the `BossBar.Overlay` enum. This is an enum that belongs to the BossBar interace in the Adventure library - a separate interface from what we use.
 
 This feature only exists on 1.9+. If it is attempted to be updated in 1.8.x, nothing will occur.
 
