@@ -15,7 +15,7 @@ Then, inside of your Maven dependencies add the following:
 	<dependency>
 	    <groupId>com.github.amnoah.sharkbyte-bossbar</groupId>
 	    <artifactId>core</artifactId>
-	    <version>1.0.1</version>
+	    <version>1.1.0</version>
 	    <scope>compile</scope>
 	</dependency>
 ```
@@ -29,7 +29,7 @@ Inside of your Gradle repositories add the following:
 
 Then, inside of your Gradle dependencies add the following:
 ```gradle
-	implementation 'com.github.amnoah.sharkbyte-bossbar:core:1.0.1'
+	implementation 'com.github.amnoah.sharkbyte-bossbar:core:1.1.0
 ```
 
 # Step 2: Relocating the package
