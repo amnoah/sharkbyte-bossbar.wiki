@@ -3,10 +3,10 @@
 This code will create a new boss bar for the user that has the text "Example BossBar", full health, and is the color green.
 
 ```java
-private BossBar bossBar;
+private SBBossBar bossBar;
 
 public void createBossBar(User user) {
-    bossBar = BossBar.createBossBar(user, "Example BossBar", 1.0, WrapperPlayServerBossBar.Color.GREEN, null);
+    bossBar = SBBossBar.createBossBar(user, "Example BossBar", 1.0, BossBar.Color.GREEN, null);
     bossBar.create();
 }
 ```
@@ -29,8 +29,8 @@ This code will set the boss bar to be 75% full, be the color white, and be divid
 ```java
 public void updateSettings() {
     bossBar.setHealth(0.75);
-    bossBar.setColor(WrapperPlayServerBossBar.Color.WHITE);
-    bossBar.setDivision(WrapperPlayServerBossBar.Division.NOTCHES_20);
+    bossBar.setColor(BossBar.Color.WHITE);
+    bossBar.setDivision(BossBar.Overlay.NOTCHED_20);
     bossBar.update();
 }
 ```
